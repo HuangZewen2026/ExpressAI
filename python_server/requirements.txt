@@ -1,0 +1,7 @@
+mcp>=1.0.0
+fastapi
+uvicorn
+sse-starlette
+httpx~=0.28.1
+mcp~=1.21.0
+pydantic~=2.11.5
